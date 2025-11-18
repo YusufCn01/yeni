@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OtoERP.Entities", "OtoERP.Entities\OtoERP.Entities.csproj", "{28257EA1-637D-4627-8C02-4C1AA31D48E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OtoERP.Data", "OtoERP.Data\OtoERP.Data.csproj", "{FA54FC04-9C2E-4F2C-B1DF-B951811F2E31}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OtoERP.Services", "OtoERP.Services\OtoERP.Services.csproj", "{E0BA2491-9618-464B-90E5-626D56992E15}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OtoERP.Desktop", "OtoERP.Desktop\OtoERP.Desktop.csproj", "{5F125F31-24B1-42F2-8E1D-B172807C0B80}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28257EA1-637D-4627-8C02-4C1AA31D48E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28257EA1-637D-4627-8C02-4C1AA31D48E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28257EA1-637D-4627-8C02-4C1AA31D48E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28257EA1-637D-4627-8C02-4C1AA31D48E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA54FC04-9C2E-4F2C-B1DF-B951811F2E31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA54FC04-9C2E-4F2C-B1DF-B951811F2E31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA54FC04-9C2E-4F2C-B1DF-B951811F2E31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA54FC04-9C2E-4F2C-B1DF-B951811F2E31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E0BA2491-9618-464B-90E5-626D56992E15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0BA2491-9618-464B-90E5-626D56992E15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0BA2491-9618-464B-90E5-626D56992E15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0BA2491-9618-464B-90E5-626D56992E15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F125F31-24B1-42F2-8E1D-B172807C0B80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F125F31-24B1-42F2-8E1D-B172807C0B80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F125F31-24B1-42F2-8E1D-B172807C0B80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F125F31-24B1-42F2-8E1D-B172807C0B80}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EBCE88AB-4DAC-4C64-B527-896EF21F3A4D}
+	EndGlobalSection
+EndGlobal
